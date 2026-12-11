@@ -1,0 +1,2025 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #F5F0E6;
+    color: #292B24;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    width: 100%;
+    height: 85px;
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #F5F0E6;
+    border-bottom: 1px solid #E5DFD2;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #45543A;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #C66A3D;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #45463F;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #69794D;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.login-btn {
+    text-decoration: none;
+    color: #45543A;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.signup-btn {
+    text-decoration: none;
+    background-color: #45543A;
+    color: #FFFFFF;
+
+    padding: 12px 22px;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: background-color 0.3s ease;
+}
+
+.signup-btn:hover {
+    background-color: #65764C;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 650px;
+    padding: 70px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    background-color: #F5F0E6;
+}
+
+
+/* Hero Content */
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-tagline {
+    color: #C66A3D;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 28px;
+}
+
+.hero-content h1 {
+    font-size: 62px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #292B24;
+    letter-spacing: -2px;
+}
+
+.hero-content h1 span {
+    color: #69794D;
+}
+
+.hero-description {
+    max-width: 500px;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #68685F;
+    margin-top: 28px;
+}
+
+
+/* Hero Buttons */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.explore-btn {
+    background-color: #45543A;
+    color: white;
+    text-decoration: none;
+
+    padding: 17px 30px;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: background-color 0.3s ease;
+}
+
+.explore-btn:hover {
+    background-color: #65764C;
+}
+
+.match-btn {
+    color: #45543A;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* Hero Image */
+
+.hero-visual {
+    flex: 1;
+    position: relative;
+}
+
+.hero-image-box {
+    width: 100%;
+    height: 450px;
+
+    background-color: #E9E1D2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.hero-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* Floating Badge */
+
+.hero-badge {
+    position: absolute;
+    bottom: 30px;
+    left: -35px;
+
+    background-color: #FFFFFF;
+    padding: 20px 25px;
+    border-radius: 12px;
+
+    color: #68685F;
+    font-size: 14px;
+    line-height: 1.8;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.hero-badge span {
+    color: #C66A3D;
+    margin-right: 5px;
+}
+
+.hero-badge strong {
+    display: block;
+    color: #45543A;
+}
+
+
+/* =========================
+   EXPLORE CATEGORIES
+========================= */
+
+.explore-section {
+    padding: 90px 7%;
+    background-color: #FAF7F0;
+}
+
+
+/* Section Heading */
+
+.explore-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 45px;
+}
+
+.section-tagline {
+    color: #C66A3D;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.explore-header h2 {
+    font-size: 42px;
+    color: #292B24;
+    letter-spacing: -1.5px;
+}
+
+.explore-header h2 span {
+    color: #69794D;
+}
+
+.explore-description {
+    max-width: 300px;
+    color: #68685F;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+
+
+/* =========================
+   CATEGORY GALLERY
+========================= */
+
+.category-gallery {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 250px 250px 250px;
+
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+
+    border-radius: 10px;
+    background-color: #E9E1D2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+
+/* Image Dark Overlay */
+
+.gallery-item::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.65),
+        transparent 65%
+    );
+}
+
+
+/* Category Text */
+
+.gallery-caption {
+    position: absolute;
+    bottom: 22px;
+    left: 24px;
+
+    z-index: 2;
+    color: #FFFFFF;
+}
+
+.gallery-caption span {
+    color: #E9B18E;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.gallery-caption h3 {
+    font-size: 21px;
+    font-weight: 600;
+    margin: 7px 0;
+}
+
+.gallery-caption p {
+    font-size: 12px;
+    color: #F5F0E6;
+}
+
+
+/* =========================
+   ASYMMETRICAL GRID LAYOUT
+========================= */
+
+.electronics-item {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+}
+
+.furniture-item {
+    grid-column: 3 / 5;
+    grid-row: 1 / 2;
+}
+
+.books-item {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+}
+
+.home-item {
+    grid-column: 4 / 5;
+    grid-row: 2 / 3;
+}
+
+.music-item {
+    grid-column: 1 / 3;
+    grid-row: 3 / 4;
+}
+
+.fashion-item {
+    grid-column: 3 / 5;
+    grid-row: 3 / 4;
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 5%;
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 46px;
+    }
+
+    .hero-image-box {
+        height: 380px;
+    }
+
+    .explore-section {
+        padding: 70px 5%;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 50px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+
+    .hero-image-box {
+        height: 350px;
+    }
+
+    .hero-badge {
+        left: 10px;
+    }
+
+    .explore-section {
+        padding: 60px 6%;
+    }
+
+    .explore-header {
+        display: block;
+    }
+
+    .explore-description {
+        margin-top: 15px;
+    }
+
+    .category-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 220px);
+    }
+
+    .electronics-item,
+    .furniture-item,
+    .music-item,
+    .fashion-item {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .books-item,
+    .home-item {
+        grid-column: span 1;
+        grid-row: auto;
+    }
+
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .hero-image-box {
+        height: 280px;
+    }
+
+    .explore-header h2 {
+        font-size: 32px;
+    }
+
+    .category-gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .gallery-item {
+        grid-column: span 1;
+        grid-row: auto;
+        height: 240px;
+    }
+
+}
+/* =========================
+   TRENDING RENTALS
+========================= */
+
+.trending-section {
+    padding: 90px 7%;
+    background-color: #F5F0E6;
+}
+
+.trending-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 40px;
+}
+
+.trending-header h2 {
+    font-size: 42px;
+    color: #292B24;
+    letter-spacing: -1.5px;
+}
+
+.trending-header h2 span {
+    color: #69794D;
+}
+
+.trending-description {
+    max-width: 300px;
+    color: #68685F;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: #FAF7F0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.product-image {
+    height: 240px;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #F5F0E6;
+    color: #45543A;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.product-info {
+    padding: 22px;
+}
+
+.product-category {
+    color: #C66A3D;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.product-info h3 {
+    font-size: 19px;
+    color: #292B24;
+    margin-bottom: 10px;
+}
+
+.product-condition {
+    font-size: 12px;
+    color: #77766D;
+}
+
+.product-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.product-bottom p {
+    color: #68685F;
+    font-size: 13px;
+}
+
+.product-bottom strong {
+    font-size: 22px;
+    color: #45543A;
+}
+
+.wishlist-btn {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #DDD6C8;
+    background: transparent;
+    border-radius: 50%;
+    font-size: 22px;
+    color: #45543A;
+    cursor: pointer;
+}
+
+.wishlist-btn.active {
+    background: #C66A3D;
+    color: white;
+}
+
+.rent-btn {
+    width: 100%;
+    padding: 13px;
+    background: #45543A;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.rent-btn:hover {
+    background: #69794D;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .trending-section {
+        padding: 60px 6%;
+    }
+
+    .trending-header {
+        display: block;
+    }
+
+    .trending-description {
+        margin-top: 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .trending-header h2 {
+        font-size: 32px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* =========================
+   TRENDING CARDS POLISH
+========================= */
+
+/* Equal card heights */
+.product-grid {
+    align-items: stretch;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Consistent image height */
+.product-image {
+    height: 230px;
+    flex-shrink: 0;
+}
+
+/* Better information spacing */
+.product-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 24px;
+}
+
+.product-category {
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.product-info h3 {
+    line-height: 1.4;
+    min-height: 27px;
+}
+
+.product-condition {
+    margin-top: 3px;
+}
+
+/* Align prices and wishlist */
+.product-bottom {
+    margin-top: auto;
+    padding-top: 22px;
+    margin-bottom: 18px;
+}
+
+/* Better wishlist interaction */
+.wishlist-btn {
+    transition: all 0.3s ease;
+}
+
+.wishlist-btn:hover {
+    background-color: #C66A3D;
+    color: white;
+    border-color: #C66A3D;
+    transform: scale(1.08);
+}
+
+/* Better button interaction */
+.rent-btn {
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+}
+
+.rent-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(69, 84, 58, 0.18);
+}
+
+/* Smooth image presentation */
+.product-image img {
+    transition: transform 0.5s ease;
+}
+
+/* Mobile adjustments */
+@media (max-width: 480px) {
+    .product-image {
+        height: 220px;
+    }
+
+    .product-info {
+        padding: 20px;
+    }
+}
+/* =========================
+   PRODUCT DETAILS PAGE
+========================= */
+
+.product-details {
+    max-width: 1200px;
+    margin: 70px auto;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.product-detail-image {
+    background: #FAF7F0;
+    border-radius: 18px;
+    overflow: hidden;
+    height: 500px;
+}
+
+.product-detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-detail-info {
+    padding: 10px 0;
+}
+
+.product-detail-info h1 {
+    font-size: 36px;
+    color: #292B24;
+    margin: 12px 0;
+}
+
+.product-detail-info > h2 {
+    font-size: 30px;
+    color: #45543A;
+    margin: 20px 0;
+}
+
+.product-detail-info small {
+    font-size: 16px;
+    color: #68685F;
+}
+
+.rental-calculator {
+    background: #FAF7F0;
+    padding: 28px;
+    border-radius: 16px;
+    margin-top: 30px;
+}
+
+.rental-calculator h2 {
+    color: #45543A;
+    margin-bottom: 10px;
+}
+
+.rental-calculator p {
+    color: #68685F;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.rental-calculator label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #292B24;
+    font-weight: 600;
+}
+
+.rental-calculator input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d8d4c9;
+    border-radius: 8px;
+    background: white;
+    font-family: inherit;
+}
+
+.calculation-result {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 24px 0;
+}
+
+.calculation-result p {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.calculation-result strong {
+    color: #45543A;
+}
+
+.calculation-result h3 {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #292B24;
+    margin-top: 15px;
+}
+
+.calculation-result h3 span {
+    color: #C66A3D;
+}
+
+.rental-calculator .rent-btn {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .product-details {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 30px auto;
+        padding: 20px;
+    }
+
+    .product-detail-image {
+        height: 320px;
+    }
+
+    .product-detail-info h1 {
+        font-size: 28px;
+    }
+}
+/* PASSWORD WRAPPER */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 45px;
+}
+
+/* EYE BUTTON */
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 5px;
+    color: #40352D;
+}
+/* =========================
+   PRODUCT CONDITION
+========================= */
+
+.product-condition-box {
+    margin: 20px 0;
+    padding: 18px;
+    background: #F7F3EC;
+    border: 1px solid #E8D9C5;
+    border-radius: 12px;
+}
+
+.product-condition-box h3 {
+    font-size: 17px;
+    color: #40352D;
+    margin-bottom: 10px;
+}
+
+.condition-badge {
+    display: inline-block;
+    padding: 7px 14px;
+    background: #73764B;
+    color: #FFFFFF;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#condition-description {
+    margin-top: 10px;
+    color: #817568;
+    font-size: 14px;
+    line-height: 1.6;
+}
+/* =========================
+   RENT BEFORE YOU BUY
+========================= */
+
+.rent-before-buy {
+    margin: 20px 0;
+    padding: 20px;
+    background: #F7F3EC;
+    border: 1px solid #E8D9C5;
+    border-radius: 12px;
+}
+
+.rent-before-buy h3 {
+    color: #40352D;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.rent-before-buy p {
+    color: #817568;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.rent-buy-note {
+    color: #73764B;
+    font-size: 14px;
+    margin: 9px 0;
+    font-weight: 500;
+}
+
+.rent-buy-note span {
+    color: #73764B;
+    font-weight: bold;
+    margin-right: 7px;
+}
+/* RENT BEFORE YOU BUY BUTTON */
+
+.buy-interest-btn {
+    margin-top: 15px;
+    padding: 11px 20px;
+    background: #C66A43;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.buy-interest-btn:hover {
+    background: #A95332;
+}
+/* =========================
+   AVAILABILITY CALENDAR
+========================= */
+
+.availability-section {
+    margin: 20px 0;
+    padding: 20px;
+    background: #F7F3EC;
+    border: 1px solid #E8D9C5;
+    border-radius: 12px;
+}
+
+.availability-section h3 {
+    color: #40352D;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.availability-section p {
+    color: #817568;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.availability-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #73764B;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.available-dot {
+    width: 9px;
+    height: 9px;
+    background: #73764B;
+    border-radius: 50%;
+}
+
+.availability-section label {
+    display: block;
+    color: #40352D;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.availability-section input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D8BFA8;
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: #40352D;
+    font-family: inherit;
+}
+/* =========================
+   RENTAL EXTENSION
+========================= */
+
+.rental-extension {
+    margin-top: 20px;
+    padding: 18px;
+    background: #F7F3EC;
+    border: 1px solid #E8D9C5;
+    border-radius: 12px;
+}
+
+.rental-extension h3 {
+    color: #40352D;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.rental-extension p {
+    color: #817568;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.rental-extension label {
+    display: block;
+    color: #40352D;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.rental-extension input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D8BFA8;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.extend-rental-btn {
+    padding: 11px 18px;
+    background: #73764B;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.extend-rental-btn:hover {
+    background: #5D603D;
+}
+
+#extension-result {
+    margin-top: 12px;
+    color: #73764B;
+    font-size: 14px;
+    font-weight: 600;
+}
+/* =========================
+   RETURN REMINDER
+========================= */
+
+.return-reminder {
+    margin: 20px 0;
+    padding: 20px;
+    background: #F7F3EC;
+    border: 1px solid #E8D9C5;
+    border-radius: 12px;
+}
+
+.return-reminder h3 {
+    color: #40352D;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.return-reminder p {
+    color: #817568;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.return-reminder label {
+    display: block;
+    color: #40352D;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.return-reminder input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D8BFA8;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.set-reminder-btn {
+    padding: 11px 18px;
+    background: #C66A43;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.set-reminder-btn:hover {
+    background: #A95332;
+}
+
+#reminder-message {
+    margin-top: 12px;
+    color: #73764B;
+    font-size: 14px;
+    font-weight: 600;
+}
+/* =========================
+   RENTKART - CATEGORY PAGE
+========================= */
+
+.category-page {
+    padding: 70px 8%;
+    min-height: 80vh;
+    background: #F5F0E6;
+}
+
+.category-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.category-heading > p:first-child {
+    color: #C66A3D;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.category-heading h1 {
+    color: #292B24;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.category-heading > p:last-child {
+    color: #68685F;
+    font-size: 15px;
+}
+
+
+/* CATEGORY PRODUCT GRID */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+
+/* CATEGORY PRODUCT CARD */
+
+.category-grid .product-card {
+    position: relative;
+    background: #FAF7F0;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(41, 43, 36, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-grid .product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(41, 43, 36, 0.13);
+}
+
+
+/* PRODUCT IMAGE */
+
+.category-grid .product-card > img.product-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* PRODUCT INFORMATION */
+
+.category-grid .product-info {
+    padding: 20px;
+}
+
+.category-grid .product-info h3 {
+    color: #292B24;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.category-grid .product-condition {
+    color: #68685F;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.category-grid .product-price {
+    color: #45543A;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.category-grid .product-price span {
+    color: #68685F;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+
+/* VIEW DETAILS BUTTON */
+
+.category-grid .rent-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    background: #45543A;
+    color: #FFFFFF;
+    padding: 12px;
+    border-radius: 7px;
+    transition: background 0.3s ease;
+}
+
+.category-grid .rent-btn:hover {
+    background: #C66A3D;
+}
+
+
+/* WISHLIST BUTTON */
+
+.category-grid .wishlist-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: #FAF7F0;
+    color: #45543A;
+    font-size: 23px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.category-grid .wishlist-btn.active {
+    color: #C66A3D;
+}
+
+
+/* BACK TO CATEGORIES */
+
+.back-home {
+    text-align: center;
+    margin-top: 45px;
+}
+
+.back-home a {
+    color: #45543A;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-home a:hover {
+    color: #C66A3D;
+}
+
+
+/* CLICKABLE CATEGORY TILES */
+
+.gallery-item {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .category-page {
+        padding: 45px 5%;
+    }
+
+    .category-heading h1 {
+        font-size: 29px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* =========================
+   RENTKART - SMART MATCH
+========================= */
+
+.smart-match-section {
+    padding: 80px 8%;
+    background: #E9E1D2;
+}
+
+.smart-match-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.smart-match-header .section-tagline {
+    color: #C66A3D;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.smart-match-header h2 {
+    font-size: 38px;
+    color: #292B24;
+    margin-bottom: 15px;
+}
+
+.smart-match-header h2 span {
+    color: #69794D;
+}
+
+.smart-match-header > p:last-child {
+    color: #68685F;
+    line-height: 1.7;
+}
+
+
+/* FORM CONTAINER */
+
+.smart-match-container {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: #FAF7F0;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(41, 43, 36, 0.08);
+}
+
+.match-field {
+    margin-bottom: 22px;
+}
+
+.match-field label {
+    display: block;
+    color: #292B24;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.match-field select,
+.match-field input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #D8D0C1;
+    border-radius: 7px;
+    background: #FFFFFF;
+    color: #292B24;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.match-field select:focus,
+.match-field input:focus {
+    border-color: #69794D;
+    box-shadow: 0 0 0 3px rgba(105, 121, 77, 0.12);
+}
+
+
+/* FIND MATCH BUTTON */
+
+#find-match-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    background: #45543A;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#find-match-btn:hover {
+    background: #C66A3D;
+}
+
+
+/* MATCH RESULTS */
+
+#match-results {
+    max-width: 1100px;
+    margin: 35px auto 0;
+}
+
+#match-results h3 {
+    color: #292B24;
+    margin-bottom: 20px;
+}
+
+.match-result-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.match-result-card {
+    background: #FAF7F0;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.match-result-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.match-result-card h4 {
+    color: #292B24;
+    margin: 14px 0 8px;
+}
+
+.match-result-card p {
+    color: #68685F;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.match-result-card a {
+    display: block;
+    text-align: center;
+    padding: 11px;
+    background: #45543A;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .smart-match-section {
+        padding: 55px 5%;
+    }
+
+    .smart-match-header h2 {
+        font-size: 30px;
+    }
+
+    .smart-match-container {
+        padding: 22px;
+    }
+
+    .match-result-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* =========================
+   RENT BEFORE YOU BUY
+========================= */
+
+.rent-before-buy-section {
+    padding: 80px 8%;
+    background: #F5F0E6;
+}
+
+.rent-before-buy-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.rent-before-buy-header h2 {
+    font-size: 38px;
+    color: #292B24;
+    margin: 12px 0;
+}
+
+.rent-before-buy-header h2 span {
+    color: #C66A3D;
+}
+
+.rent-before-buy-header > p:last-child {
+    color: #69794D;
+    line-height: 1.7;
+}
+
+.rent-before-buy-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+.rent-before-buy-info,
+.buy-interest-products {
+    background: #FAF7F0;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #E5DDCF;
+}
+
+.rent-before-buy-info h3,
+.buy-interest-products h3 {
+    color: #45543A;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.rent-before-buy-info p {
+    color: #69794D;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.buy-interest-products > h3 {
+    margin-bottom: 20px;
+}
+
+#buy-interest-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 18px;
+}
+
+.buy-interest-card {
+    background: #FFFFFF;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #E5DDCF;
+}
+
+.buy-interest-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.buy-interest-card h4 {
+    color: #292B24;
+    margin: 12px 0 8px;
+}
+
+.buy-interest-card p {
+    color: #C66A3D;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.buy-interest-card .rent-btn {
+    display: block;
+    text-align: center;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .rent-before-buy-content {
+        grid-template-columns: 1fr;
+    }
+
+    .rent-before-buy-section {
+        padding: 55px 5%;
+    }
+
+    .rent-before-buy-header h2 {
+        font-size: 30px;
+    }
+
+}
+/* =========================
+   MY WISHLIST PAGE
+========================= */
+
+.wishlist-page {
+    padding: 70px 8%;
+    min-height: 75vh;
+    background: #F5F0E6;
+}
+
+.wishlist-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.wishlist-header h1 {
+    font-size: 40px;
+    color: #292B24;
+    margin: 12px 0;
+}
+
+.wishlist-header h1 span {
+    color: #C66A3D;
+}
+
+.wishlist-header p:last-child {
+    color: #69794D;
+    line-height: 1.7;
+}
+
+.wishlist-products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.wishlist-card {
+    background: #FAF7F0;
+    border: 1px solid #E5DDCF;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 18px;
+}
+
+.wishlist-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.wishlist-card-info {
+    padding: 18px;
+}
+
+.wishlist-card-info h3 {
+    color: #292B24;
+    margin-bottom: 10px;
+}
+
+.wishlist-card-info p {
+    color: #C66A3D;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.wishlist-card .rent-btn {
+    display: block;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.remove-wishlist-btn {
+    width: 100%;
+    padding: 11px;
+    background: transparent;
+    color: #C66A3D;
+    border: 1px solid #C66A3D;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.remove-wishlist-btn:hover {
+    background: #C66A3D;
+    color: white;
+}
+
+.empty-wishlist {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px 15px;
+    color: #69794D;
+    background: #FAF7F0;
+    border-radius: 12px;
+}
+
+.wishlist-explore-btn {
+    display: block;
+    width: fit-content;
+    margin: 35px auto 0;
+    text-align: center;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .wishlist-page {
+        padding: 45px 5%;
+    }
+
+    .wishlist-header h1 {
+        font-size: 32px;
+    }
+
+    .wishlist-products {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* =========================
+   MY RENTALS PAGE
+========================= */
+
+.empty-rentals {
+    text-align: center;
+    padding: 50px 20px;
+    background: #FAF7F0;
+    border-radius: 16px;
+    margin: 30px auto;
+}
+
+.empty-rentals h2 {
+    color: #45543A;
+    margin-bottom: 12px;
+}
+
+.empty-rentals p {
+    color: #69794D;
+    margin-bottom: 25px;
+}
+
+.rental-booking-card {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    background: #FAF7F0;
+    padding: 25px;
+    margin: 25px auto;
+    border-radius: 18px;
+    max-width: 950px;
+    box-shadow: 0 5px 18px rgba(41, 43, 36, 0.08);
+}
+
+.rental-booking-image {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.rental-booking-details {
+    flex: 1;
+}
+
+.rental-booking-details h2 {
+    color: #292B24;
+    margin-bottom: 15px;
+}
+
+.rental-booking-details p {
+    color: #69794D;
+    margin: 9px 0;
+}
+
+.rental-booking-details h3 {
+    color: #45543A;
+    margin: 15px 0;
+}
+
+.rental-status {
+    display: inline-block;
+    background: #E5EDDA;
+    color: #45543A;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 5px 0 15px;
+}
+
+.cancel-rental-btn {
+    display: block;
+    background: #C66A3D;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.cancel-rental-btn:hover {
+    background: #A9532E;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .rental-booking-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px;
+    }
+
+    .rental-booking-image {
+        width: 100%;
+        height: 220px;
+    }
+
+    .rental-booking-details {
+        width: 100%;
+    }
+
+}
+/* ORDER TRACKING TIMELINE */
+
+.order-timeline {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.timeline-step {
+    text-align: center;
+    min-width: 65px;
+    color: #999;
+}
+
+.timeline-step span {
+    display: inline-flex;
+    width: 28px;
+    height: 28px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.timeline-step p {
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.timeline-step.completed {
+    color: #45543A;
+}
+
+.timeline-step.completed span {
+    background: #45543A;
+    color: white;
+    border-color: #45543A;
+}
+
+.timeline-line {
+    height: 2px;
+    width: 25px;
+    background: #ccc;
+    margin-bottom: 20px;
+}
+
+
+
+

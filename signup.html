@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Up | RentKart</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        .auth-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #F7F3EC;
+            padding: 30px 15px;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .auth-container {
+            width: 100%;
+            max-width: 950px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: #FFFFFF;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 12px 35px rgba(64, 53, 45, 0.12);
+        }
+
+        .auth-brand {
+            background: #73764B;
+            color: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 50px;
+        }
+
+        .auth-logo {
+            font-size: 30px;
+            font-weight: 700;
+            margin-bottom: 65px;
+        }
+
+        .auth-logo span {
+            color: #E8D9C5;
+        }
+
+        .auth-brand h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .auth-brand p {
+            color: #F0E8DB;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .auth-form {
+            padding: 40px 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .auth-back {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #73764B;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .auth-form h2 {
+            color: #40352D;
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .auth-form > p {
+            color: #817568;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .auth-form label {
+            display: block;
+            margin: 12px 0 6px;
+            color: #40352D;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .auth-form input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #E4D8C8;
+            border-radius: 8px;
+            background: #FFFEFC;
+            outline: none;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        .auth-form input:focus {
+            border-color: #73764B;
+        }
+
+        /* PASSWORD EYE BUTTON */
+        .password-wrapper {
+            position: relative;
+            width: 100%;
+        }
+
+        .password-wrapper input {
+            padding-right: 45px;
+        }
+
+        .toggle-password {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            font-size: 18px;
+            padding: 4px;
+        }
+
+        .auth-button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 22px;
+            background: #C66A43;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .auth-button:hover {
+            background: #A95332;
+        }
+
+        .auth-switch {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #817568;
+        }
+
+        .auth-switch a {
+            color: #C66A43;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        @media(max-width: 700px) {
+            .auth-container {
+                grid-template-columns: 1fr;
+            }
+
+            .auth-brand {
+                padding: 25px 30px;
+                min-height: 190px;
+            }
+
+            .auth-logo {
+                margin-bottom: 25px;
+            }
+
+            .auth-brand h1 {
+                font-size: 28px;
+            }
+
+            .auth-form {
+                padding: 30px 25px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <section class="auth-page">
+
+        <div class="auth-container">
+
+            <!-- BRAND PANEL -->
+            <div class="auth-brand">
+
+                <div class="auth-logo">
+                    Rent<span>Kart.</span>
+                </div>
+
+                <h1>Join RentKart!</h1>
+
+                <p>
+                    Create your account and discover
+                    a smarter way to rent.
+                    Rent more, spend less and enjoy more.
+                </p>
+
+            </div>
+
+
+            <!-- SIGN UP FORM -->
+            <div class="auth-form">
+
+                <a href="index.html" class="auth-back">
+                    ← Back to Home
+                </a>
+
+                <h2>Create Account</h2>
+
+                <p>
+                    Enter your details to get started.
+                </p>
+
+                <form id="signup-form">
+
+                    <!-- FULL NAME -->
+                    <label for="signup-name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="signup-name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+
+                    <!-- EMAIL -->
+                    <label for="signup-email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="signup-email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+
+                    <!-- MOBILE -->
+                    <label for="signup-mobile">
+                        Mobile Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="signup-mobile"
+                        placeholder="Enter your 10-digit mobile number"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        required
+                    >
+
+
+                    <!-- PASSWORD -->
+                    <label for="signup-password">
+                        Password
+                    </label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="signup-password"
+                            placeholder="Create a password"
+                            minlength="6"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            onclick="togglePassword('signup-password', this)"
+                            aria-label="Show password"
+                        >
+                            👁
+                        </button>
+
+                    </div>
+
+
+                    <!-- CONFIRM PASSWORD -->
+                    <label for="confirm-password">
+                        Confirm Password
+                    </label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            placeholder="Confirm your password"
+                            minlength="6"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            onclick="togglePassword('confirm-password', this)"
+                            aria-label="Show confirm password"
+                        >
+                            👁
+                        </button>
+
+                    </div>
+
+
+                    <!-- SIGN UP BUTTON -->
+                    <button type="submit" class="auth-button">
+                        Create Account
+                    </button>
+
+                </form>
+
+
+                <!-- LOGIN LINK -->
+                <div class="auth-switch">
+
+                    Already have an account?
+
+                    <a href="login.html">
+                        Login
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

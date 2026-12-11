@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | RentKart</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+            RentKart.
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#explore">Explore</a>
+        </div>
+
+    </nav>
+
+
+    <!-- SINGLE PRODUCT DETAILS SECTION -->
+    <section class="product-details">
+
+        <!-- PRODUCT IMAGE -->
+        <div class="product-detail-image">
+
+            <img
+                id="detail-image"
+                src="assets/images/camera.jpg"
+                alt="Rental product"
+            >
+
+        </div>
+
+
+        <!-- PRODUCT INFORMATION -->
+        <div class="product-detail-info">
+
+            <p class="product-category">
+                RENTKART COLLECTION
+            </p>
+
+            <h1 id="detail-name">
+                Professional Nikon Camera
+            </h1>
+            <!-- PRODUCT CONDITION -->
+            <div class="product-condition-box">
+
+             <h3>Product Condition</h3>
+
+                <span class="condition-badge" id="detail-condition">
+                Like New
+                </span>
+
+            <p id="condition-description">
+                Carefully inspected and tested before every rental.
+            </p>
+
+            </div>
+
+
+            <h2 id="detail-price">
+                ₹450 <small>/ day</small>
+            </h2>
+            <!-- RENT BEFORE YOU BUY -->
+            <div class="rent-before-buy">
+
+            <h3>Rent Before You Buy</h3>
+
+            <p>
+                Not sure whether to buy? Rent this product first,
+                experience it, and decide later!
+            </p>
+
+            <div class="rent-buy-note">
+                <span>✓</span>
+                Try before you buy
+            </div>
+
+            <div class="rent-buy-note">
+                <span>✓</span>
+                Experience the product before purchasing
+            </div>
+
+            <button type="button" class="buy-interest-btn" id="buy-interest-btn">
+                Interested in Buying?
+            </button>
+
+        </div>
+        <!-- AVAILABILITY CALENDAR -->
+        <div class="availability-section">
+
+            <h3>Check Product Availability</h3>
+
+            <p>Check available dates before booking your rental.</p>
+
+            <div class="availability-status">
+                <span class="available-dot"></span>
+                Available for rental
+            </div>
+
+            <label for="availability-date">
+                Check a Date
+            </label>
+
+            <input type="date" id="availability-date">
+
+            <p id="availability-message">
+                Select a date to check availability.
+            </p>
+
+        </div>
+
+            <!-- RENT CALCULATOR -->
+            <div class="rental-calculator">
+
+                <h2>Rent Calculator</h2>
+
+                <p>
+                    Select your rental dates to calculate the estimated cost.
+                </p>
+
+
+                <!-- START DATE -->
+                <label for="start-date">
+                    Rental Start Date
+                </label>
+
+                <input
+                    type="date"
+                    id="start-date"
+                >
+
+
+                <!-- END DATE -->
+                <label for="end-date">
+                    Rental End Date
+                </label>
+
+                <input
+                    type="date"
+                    id="end-date"
+                >
+
+
+                <!-- CALCULATION RESULT -->
+                <div class="calculation-result">
+
+                    <p>
+                        Rental Duration:
+                        <strong id="rental-days">0 days</strong>
+                    </p>
+
+                    <p>
+                        Rental Amount:
+                        <strong id="rental-amount">₹0</strong>
+                    </p>
+
+                    <p>
+                        Security Deposit:
+                        <strong id="security-deposit">₹0</strong>
+                    </p>
+
+                    <hr>
+
+                    <h3>
+                        Estimated Total:
+                        <span id="total-amount">₹0</span>
+                    </h3>
+
+                </div>
+
+
+                <!-- CALCULATE BUTTON -->
+                <button
+                    type="button"
+                    class="rent-btn"
+                    id="calculate-btn"
+                >
+                    Calculate Rent
+                </button>
+                <!--BOOK RENTAL BUTTON-->
+                <button
+                type="button"
+                class="rent-btn"
+                id="book-rental-btn">
+                Book This Rental
+
+            
+            </button>
+                <!-- RENTAL EXTENSION -->
+
+            <div class="rental-extension">
+
+                <h3>Need More Time?</h3>
+
+                <p>Extend your rental period whenever you need.</p>
+
+                <label for="extension-days">
+                    Additional Rental Days
+                </label>
+
+                <input
+                    type="number"
+                    id="extension-days"
+                    min="1"
+                    placeholder="Enter extra days"
+                >
+
+                <button
+                    type="button"
+                    id="extend-rental-btn"
+                    class="extend-rental-btn"
+                >
+                    Calculate Extension
+                </button>
+
+                <div id="extension-result"></div>
+
+            </div>
+
+            
+
+        </div>
+        <!-- RETURN REMINDER -->
+
+        <div class="return-reminder">
+
+            <h3>Return Reminder</h3>
+
+            <p>Never miss your rental return date!</p>
+
+            <label for="reminder-date">
+                Your Return Date
+            </label>
+
+            <input
+                type="date"
+                id="reminder-date"
+            >
+
+            <button
+                type="button"
+                id="set-reminder-btn"
+                class="set-reminder-btn"
+            >
+                Set Return Reminder
+            </button>
+
+            <div id="reminder-message"></div>
+
+        </div>
+        </div>
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/product-details.js"></script>
+
+</body>
+
+</html>
